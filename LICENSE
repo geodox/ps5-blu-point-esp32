@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 geodox
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+The MIT license above covers the ESP32 port authored for this repository:
+everything under components/blupoint/, main/, host_test/, tools/, and the
+project build files (CMakeLists.txt, partitions.csv, sdkconfig.defaults, PORT.md).
+
+It does NOT cover the bundled third-party material, which remains the property
+of its original authors and is redistributed here only to make the port
+buildable. See THIRD-PARTY / CREDITS in README.md:
+
+  - offsets.py and chains/relapse_offsets.py — firmware offset tables from
+    the original ps5-blu-point project by Gl0ttis.
+  - external/wobkot-*.bin, external/post_esc.*, external/post_return_repair.*
+    — kernel-exploit and loader payloads from the wobkot project.
+
+No separate license was published with those upstream components. They are
+included on a best-effort archival/educational basis; if you are an upstream
+author and want them removed or relicensed, open an issue.

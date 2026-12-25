@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.swp
+*.swo
+*~
+.DS_Store
+.claude/
+
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+
+# host_test build artifacts
+host_test/dump_core
+host_test/dump_core.exe
+host_test/dump_stages
+host_test/dump_stages.exe
+host_test/dump_orch
+host_test/dump_orch.exe
+host_test/*.obj
+host_test/*.pdb
+*.o

@@ -1,0 +1,6 @@
+# 4 MB flash. Single app; the embedded payloads (elfldr 394K + kexp 17K + shellcode)
+# live inside the app image via EMBED_FILES, so the factory partition is generous.
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x6000
+phy_init, data, phy,     0xf000,   0x1000
+factory,  app,  factory, 0x10000,  0x3C0000
